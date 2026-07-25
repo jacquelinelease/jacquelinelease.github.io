@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vlog — Jacqueline Lease</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=IBM+Plex+Mono:wght@400;500&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="topnav">
+  <span class="brand">JACQUELINE_LEASE</span>
+  <div class="navlinks">
+    <a href="index.html">HOME</a>
+    <a href="research.html">RESEARCH</a>
+    <a href="cv.html">CV</a>
+    <a href="vlog.html" class="active">VLOG</a>
+    <a href="hobbies.html">HOBBIES</a>
+  </div>
+</nav>
+
+<main>
+  <p class="eyebrow">Experimental_Stream</p>
+  <h1 class="page-title">Daily Vlog & Lab Notes</h1>
+  <p class="page-lede">Raw documentation of daily lab work, conference prep, and life in Kitakyushu. Every failed reaction is a data point.</p>
+
+  <div class="vlog-strip">
+    <div class="tile">
+      <svg viewBox="0 0 100 75" xmlns="http://www.w3.org/2000/svg"><rect width="100" height="75" fill="#EFE9DC"/><g stroke="#3A342A" stroke-width="1.4" opacity="0.8"><line x1="15" y1="20" x2="55" y2="20"/><line x1="15" y1="30" x2="70" y2="30"/><line x1="15" y1="40" x2="45" y2="40"/><circle cx="80" cy="50" r="10" fill="none"/></g></svg>
+    </div>
+    <div class="tile">
+      <svg viewBox="0 0 100 75" xmlns="http://www.w3.org/2000/svg"><rect width="100" height="75" fill="#20242C"/><g fill="#6E78C4" opacity="0.9"><circle cx="30" cy="25" r="3"/><circle cx="45" cy="18" r="2"/><circle cx="60" cy="35" r="2.4"/><circle cx="75" cy="22" r="1.8"/></g><path d="M20 55 h60" stroke="#6E78C4" stroke-width="1.5"/></svg>
+    </div>
+    <div class="tile">
+      <svg viewBox="0 0 100 75" xmlns="http://www.w3.org/2000/svg"><rect width="100" height="75" fill="#EFE9DC"/><circle cx="55" cy="35" r="18" fill="#454E93" opacity="0.85"/><path d="M70 45 L88 63" stroke="#20242C" stroke-width="3"/></svg>
+    </div>
+  </div>
+
+  <div class="filters">
+    <button class="tab active" data-cat="all">ALL</button>
+    <button class="tab" data-cat="experiment">EXPERIMENT</button>
+    <button class="tab" data-cat="hobby">HOBBY</button>
+    <button class="tab" data-cat="travel">TRAVEL</button>
+    <button class="tab" data-cat="learning">LEARNING</button>
+    <button class="tab" data-cat="daily_life">DAILY LIFE</button>
+  </div>
+
+  <div class="vlog-grid">
+
+    <div class="vlog-card" data-cat="experiment">
+      <div class="vlog-card-head">
+        <span class="status-dot failure"></span><span class="vlog-status-label failure">FAILURE</span>
+        <span class="vlog-date mono">2026-07-20</span>
+      </div>
+      <span class="vlog-cat mono">EXPERIMENT</span>
+      <h3>TGA Slide: Residual Mass Recheck</h3>
+      <p>Caught an error in the p-CNF TGA slide — the residual mass claim didn't match the curve. Re-ran the analysis and corrected the interpretation before the Green Chemistry Conference deck goes final.</p>
+      <div class="vlog-tags"><span class="vlog-tag">TGA</span><span class="vlog-tag">p-CNF</span><span class="vlog-tag">CONFERENCE</span></div>
+    </div>
+
+    <div class="vlog-card" data-cat="experiment">
+      <div class="vlog-card-head">
+        <span class="status-dot success"></span><span class="vlog-status-label success">SUCCESS</span>
+        <span class="vlog-date mono">2026-07-15</span>
+      </div>
+      <span class="vlog-cat mono">EXPERIMENT</span>
+      <h3>Fixed the Chart Animation Bug</h3>
+      <p>Per-category build animations were breaking the PowerPoint file. Switched to whole-shape targeting only and renumbered duplicate table shape IDs — deck opens clean now.</p>
+      <div class="vlog-tags"><span class="vlog-tag">PPTX</span><span class="vlog-tag">XML</span><span class="vlog-tag">BAMBOO_WASTE</span></div>
+    </div>
+
+    <div class="vlog-card" data-cat="travel">
+      <div class="vlog-card-head">
+        <span class="status-dot success"></span><span class="vlog-status-label success">SUCCESS</span>
+        <span class="vlog-date mono">2026-07-30</span>
+      </div>
+      <span class="vlog-cat mono">TRAVEL</span>
+      <h3>MACRO 2026, Kuching — Presentation Day</h3>
+      <p>Presented mechanochemical cellulose oleate synthesis at the Borneo Convention Centre. Good questions on the plastic film analogy slide the reviewer suggested swapping in.</p>
+      <div class="vlog-tags"><span class="vlog-tag">MACRO2026</span><span class="vlog-tag">KUCHING</span><span class="vlog-tag">CONFERENCE</span></div>
+    </div>
+
+    <div class="vlog-card" data-cat="daily_life">
+      <div class="vlog-card-head">
+        <span class="status-dot success"></span><span class="vlog-status-label success">SUCCESS</span>
+        <span class="vlog-date mono">2026-06-27</span>
+      </div>
+      <span class="vlog-cat mono">DAILY LIFE</span>
+      <h3>1st Japan Bamboo Conference — Wrap</h3>
+      <p>Presented on mechanochemical cellulose oleate; sat in on Wang Ruozhu's ACC deck too — good back-and-forth on the bamboo waste framing.</p>
+      <div class="vlog-tags"><span class="vlog-tag">BAMBOO</span><span class="vlog-tag">CONFERENCE</span><span class="vlog-tag">LAB_TEAM</span></div>
+    </div>
+
+    <div class="vlog-card" data-cat="learning">
+      <div class="vlog-card-head">
+        <span class="status-dot ongoing"></span><span class="vlog-status-label ongoing">ONGOING</span>
+        <span class="vlog-date mono">2026-07-10</span>
+      </div>
+      <span class="vlog-cat mono">LEARNING</span>
+      <h3>JSPS Proposal — Draft 9</h3>
+      <p>Ninth pass on the dual-functionalized cellulose ester proposal with Dr. Şahin (Haliç University) — tightening the naphthoate grafting rationale for UV-blocking packaging.</p>
+      <div class="vlog-tags"><span class="vlog-tag">JSPS</span><span class="vlog-tag">GRANT</span><span class="vlog-tag">NAPHTHOATE</span></div>
+    </div>
+
+    <div class="vlog-card" data-cat="travel">
+      <div class="vlog-card-head">
+        <span class="status-dot insight"></span><span class="vlog-status-label insight">INSIGHT</span>
+        <span class="vlog-date mono">2026-07-05</span>
+      </div>
+      <span class="vlog-cat mono">TRAVEL</span>
+      <h3>Planning the Tottori Road Trip</h3>
+      <p>Mapping out a road trip through Tottori Prefecture — dunes, coastline, and a few onsen towns on the route. Looking at a long weekend once the conference season quiets down.</p>
+      <div class="vlog-tags"><span class="vlog-tag">TOTTORI</span><span class="vlog-tag">ROAD_TRIP</span><span class="vlog-tag">JAPAN</span></div>
+    </div>
+
+  </div>
+</main>
+
+<footer class="sitefoot">
+  <span>© 2026 Jacqueline Lease</span>
+  <span>Kitakyushu, Japan</span>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
